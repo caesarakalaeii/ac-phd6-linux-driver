@@ -191,5 +191,5 @@ declares `MODULE_LICENSE("GPL")`. The changes in this repository are released un
 the same terms, GPL-2.0-or-later; see [LICENSE](LICENSE). The Windows driver was only
 read to learn the buffer layout; none of it is included.
 
-The first commit is the unmodified vendor source, so
-`git diff $(git rev-list --max-parents=0 HEAD) HEAD -- driver/` shows every change.
+The `vendor` branch holds the unmodified vendor source, so
+`git diff origin/vendor origin/main -- driver/` shows every change.
